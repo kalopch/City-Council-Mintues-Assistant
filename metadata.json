@@ -1,0 +1,5 @@
+{
+  "name": "CivicPulse: Council Decision Analyzer",
+  "description": "A standardized reporting tool for City Council meetings. Analyzes transcripts or notes to extract decisions, score their importance, assess budget impact, and identify affected stakeholders using AI.",
+  "requestFramePermissions": []
+}
